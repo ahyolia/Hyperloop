@@ -1,0 +1,50 @@
+[
+  {
+    "id": "L1",
+    "name": "Ligne Côtier Sud",
+    "stops": ["Nouméa", "Mont-Dore", "Boulouparis", "La Foa", "Bourail"],
+    "basePrice": 2000
+  },
+  {
+    "id": "L2",
+    "name": "Ligne Transversale",
+    "stops": ["Bourail", "Poya", "Koné", "Pouembout", "Voh"],
+    "basePrice": 2500
+  },
+  {
+    "id": "L3",
+    "name": "Ligne Îles Loyauté - Lifou",
+    "stops": ["Nouméa", "Lifou"],
+    "basePrice": 3500
+  },
+  {
+    "id": "L4",
+    "name": "Ligne Îles Loyauté - Maré",
+    "stops": ["Nouméa", "Maré"],
+    "basePrice": 3400
+  },
+  {
+    "id": "L5",
+    "name": "Ligne Îles Loyauté - Ouvéa",
+    "stops": ["Nouméa", "Ouvéa"],
+    "basePrice": 3600
+  },
+  {
+    "id": "L6",
+    "name": "Ligne Nord - Lifou",
+    "stops": ["Koné", "Pouembout", "Voh", "Lifou"],
+    "basePrice": 3700
+  },
+  {
+    "id": "L7",
+    "name": "Ligne Nord - Maré",
+    "stops": ["Koné", "Pouembout", "Voh", "Maré"],
+    "basePrice": 3650
+  },
+  {
+    "id": "L8",
+    "name": "Ligne Nord - Ouvéa",
+    "stops": ["Koné", "Pouembout", "Voh", "Ouvéa"],
+    "basePrice": 3750
+  }
+]

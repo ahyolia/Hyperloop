@@ -1,0 +1,60 @@
+.classes-intro {
+  text-align: center;
+  margin: 2rem 0 3rem 0;
+  font-size: 1.2rem; /* Augmentation de la taille de la police pour plus de présence */
+  color: #333; /* Ajout d'une couleur pour plus de lisibilité, ajustable */
+}
+
+.classes-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2.5rem;
+  justify-content: center;
+}
+
+.class-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centrage horizontal */
+  justify-content: center; /* Centrage vertical */
+  max-width: 350px;
+  padding: 2rem 1.5rem;
+  height: 100%; /* Pour garantir que le centrage vertical fonctionne */
+}
+
+.class-img {
+  width: 100%;
+  max-width: 250px;
+  border-radius: 12px;
+  margin-bottom: 1.2rem;
+  object-fit: cover;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+}
+
+.class-details {
+  text-align: center; /* Centrage horizontal du texte */
+}
+
+.class-details h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.7rem;
+}
+
+.class-details p {
+  font-size: 1.1rem;
+  margin-bottom: 1.2rem;
+}
+
+.class-tarif {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #C8B444;
+  text-align: center; /* Centrage du tarif */
+}
+
+.tarif-label {
+  margin-right: 0.5rem;
+}

@@ -1,0 +1,561 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="fr" datatype="plaintext" original="ng2.template">
+    <body>
+      <trans-unit id="3476583629594890489" datatype="html">
+        <source>Accueil</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">8,9</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1956073378030411818" datatype="html">
+        <source>Classes</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">9,10</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">39,40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2091993906376974" datatype="html">
+        <source>Itinéraires</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">10,11</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">41,42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4746424028063319439" datatype="html">
+        <source>Horaires</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">11,12</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">40,41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="9027242646857311536" datatype="html">
+        <source> Hyperloop Nouvelle-Calédonie<x id="LINE_BREAK" ctype="lb" equiv-text="&lt;br&gt;"/> Voyagez plus vite, plus loin, plus vert. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">24,26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7143579180750436311" datatype="html">
+        <source>Services</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">36,37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4700669626138247597" datatype="html">
+        <source>Réservation</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">38,39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5368509362627036368" datatype="html">
+        <source>Entreprise</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">45,46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7131503233535545455" datatype="html">
+        <source>À propos</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">47,48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3124071021732636543" datatype="html">
+        <source>Équipe</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">48,49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3367314208365164186" datatype="html">
+        <source>Actualités</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">49,50</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/home.html</context>
+          <context context-type="linenumber">54,55</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3347392384326074278" datatype="html">
+        <source>Liens utiles</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">53,54</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7922989125096435449" datatype="html">
+        <source>Contact</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">55,56</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2806917038528218276" datatype="html">
+        <source>FAQ</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">56,57</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2288513108450439427" datatype="html">
+        <source>Support</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">57,58</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4591804864028254190" datatype="html">
+        <source>Légal</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">61,62</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5066959347903984445" datatype="html">
+        <source>Accessibilité</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">63,64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2079395509894825886" datatype="html">
+        <source>Conditions</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">64,65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3429759362398082078" datatype="html">
+        <source>Politique de remboursement</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">65,66</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1282533664798389802" datatype="html">
+        <source> © 2025 Hyperloop Nouvelle-Calédonie. Tous droits réservés. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">71,72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5003654656628947608" datatype="html">
+        <source> Sièges larges et inclinables avec appuie-tête, vue panoramique sur le lagon et les paysages tropicaux.<x id="LINE_BREAK" ctype="lb" equiv-text="&lt;br&gt;"/> Espace intime, finitions en bois, écrans individuels et service haut de gamme. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/classes/classes.html</context>
+          <context context-type="linenumber">15,17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1091834982445542733" datatype="html">
+        <source>Tarif :</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/classes/classes.html</context>
+          <context context-type="linenumber">19,20</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/classes/classes.html</context>
+          <context context-type="linenumber">35,36</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/classes/classes.html</context>
+          <context context-type="linenumber">51,52</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2121999033739172830" datatype="html">
+        <source>+50% du prix de base </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/classes/classes.html</context>
+          <context context-type="linenumber">20,21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8365337135750672465" datatype="html">
+        <source>(base = 3ème classe)</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/classes/classes.html</context>
+          <context context-type="linenumber">21,22</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/classes/classes.html</context>
+          <context context-type="linenumber">37,38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1004201144736176743" datatype="html">
+        <source>2ème classe</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/classes/classes.html</context>
+          <context context-type="linenumber">29,30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5449435823473332563" datatype="html">
+        <source> Cabine moderne avec sièges confortables et tables pour travailler ou se détendre.<x id="LINE_BREAK" ctype="lb" equiv-text="&lt;br&gt;"/> Grandes fenêtres, décor tropical subtil, parfait équilibre entre confort et prix. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/classes/classes.html</context>
+          <context context-type="linenumber">31,33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1329277789863616021" datatype="html">
+        <source>+15% du prix de base </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/classes/classes.html</context>
+          <context context-type="linenumber">36,37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2110031971462830681" datatype="html">
+        <source>3ème classe</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/classes/classes.html</context>
+          <context context-type="linenumber">45,46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5319094596618683937" datatype="html">
+        <source> Aménagement simple et fonctionnel avec sièges confortables en rangées.<x id="LINE_BREAK" ctype="lb" equiv-text="&lt;br&gt;"/> Vue tropicale à travers de larges fenêtres, ambiance lumineuse et décontractée pour un voyage économique. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/classes/classes.html</context>
+          <context context-type="linenumber">47,49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8112328413408594609" datatype="html">
+        <source>Prix de base</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/classes/classes.html</context>
+          <context context-type="linenumber">52,53</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="9081602487703614981" datatype="html">
+        <source>Hyperloop Nouvelle-Calédonie</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/home.html</context>
+          <context context-type="linenumber">3,4</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4020184831712101063" datatype="html">
+        <source>Voyagez entre lagons et montagnes en un temps record</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/home.html</context>
+          <context context-type="linenumber">4,6</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3243838789504652996" datatype="html">
+        <source>Départ</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/home.html</context>
+          <context context-type="linenumber">9,10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3116319235279781447" datatype="html">
+        <source>Choisissez</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/home.html</context>
+          <context context-type="linenumber">11,12</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/home.html</context>
+          <context context-type="linenumber">20,21</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/home.html</context>
+          <context context-type="linenumber">29,30</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/itineraire/itineraire.html</context>
+          <context context-type="linenumber">6,7</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/itineraire/itineraire.html</context>
+          <context context-type="linenumber">14,15</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/itineraire/itineraire.html</context>
+          <context context-type="linenumber">21,22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7163148973019066404" datatype="html">
+        <source>Arrivée</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/home.html</context>
+          <context context-type="linenumber">18,19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4068343451494843053" datatype="html">
+        <source>Classe</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/home.html</context>
+          <context context-type="linenumber">27,28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3973931101896534797" datatype="html">
+        <source>Date</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/home.html</context>
+          <context context-type="linenumber">36,37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5829380065548494521" datatype="html">
+        <source>Rechercher</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/home.html</context>
+          <context context-type="linenumber">39,40</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/itineraire/itineraire.html</context>
+          <context context-type="linenumber">29,30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7918225152361373981" datatype="html">
+        <source>Bienvenue à bord</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/home.html</context>
+          <context context-type="linenumber">46,47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2026334288521014368" datatype="html">
+        <source> L’Hyperloop est la nouvelle révolution du transport en Nouvelle-Calédonie.<x id="LINE_BREAK" ctype="lb" equiv-text="&lt;br&gt;"/> Plus rapide qu’un avion, plus confortable qu’un train, il vous emmène au cœur des paysages tropicaux en quelques minutes seulement. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/home.html</context>
+          <context context-type="linenumber">48,50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7776681034232664392" datatype="html">
+        <source>Découvrez nos classes</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/home.html</context>
+          <context context-type="linenumber">70,71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3587540576860147049" datatype="html">
+        <source> Confort ultime, vue panoramique ou voyage économique : choisissez la classe qui vous ressemble !<x id="LINE_BREAK" ctype="lb" equiv-text="&lt;br&gt;"/> Nos trois classes vous offrent chacune une expérience unique pour profiter pleinement de votre trajet en Nouvelle-Calédonie. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/home.html</context>
+          <context context-type="linenumber">72,74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7987592454093978426" datatype="html">
+        <source>Voir les classes</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/home.html</context>
+          <context context-type="linenumber">75,76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1643917622091164583" datatype="html">
+        <source>Consultez les lignes et horaires selon votre ville</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/home.html</context>
+          <context context-type="linenumber">86,87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="9012554220183795222" datatype="html">
+        <source> Découvrez toutes les lignes Hyperloop disponibles au départ de votre ville.<x id="LINE_BREAK" ctype="lb" equiv-text="&lt;br&gt;"/> Consultez les horaires, explorez les itinéraires et trouvez l’option qui vous convient. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/home.html</context>
+          <context context-type="linenumber">88,90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4053465280213902023" datatype="html">
+        <source>Voir les horaires et lignes</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/home.html</context>
+          <context context-type="linenumber">91,92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="837148028879406221" datatype="html">
+        <source>Horaires Hyperloop</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/horaires/horaires.html</context>
+          <context context-type="linenumber">2,3</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="408556994870438125" datatype="html">
+        <source>Ville :</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/horaires/horaires.html</context>
+          <context context-type="linenumber">4,5</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2723254492889602105" datatype="html">
+        <source>Choisissez une ville</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/horaires/horaires.html</context>
+          <context context-type="linenumber">6,7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7164367105993970694" datatype="html">
+        <source>Choisissez une ville pour afficher les horaires Hyperloop</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/horaires/horaires.html</context>
+          <context context-type="linenumber">13,14</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7536197112387415115" datatype="html">
+        <source>Sélectionnez votre ville de départ ou d’arrivée dans la liste ci-dessus pour consulter les lignes et horaires disponibles.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/horaires/horaires.html</context>
+          <context context-type="linenumber">14,15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6077158609901099176" datatype="html">
+        <source>Départs</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/horaires/horaires.html</context>
+          <context context-type="linenumber">18,19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3428274389551627077" datatype="html">
+        <source>Arrivées</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/horaires/horaires.html</context>
+          <context context-type="linenumber">19,20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1219696759389396685" datatype="html">
+        <source>Départs depuis <x id="INTERPOLATION" equiv-text="{{ selectedCity }}"/></source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/horaires/horaires.html</context>
+          <context context-type="linenumber">23,24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="9041881571771213225" datatype="html">
+        <source>Ligne <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ dep.lineId }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/horaires/horaires.html</context>
+          <context context-type="linenumber">27,28</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/horaires/horaires.html</context>
+          <context context-type="linenumber">38,39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3297745773829806993" datatype="html">
+        <source>Vers <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ getDestination(dep.lineId, selectedCity) }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/horaires/horaires.html</context>
+          <context context-type="linenumber">28,30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6780775708939759336" datatype="html">
+        <source>Arrivées à <x id="INTERPOLATION" equiv-text="{{ selectedCity }}"/></source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/horaires/horaires.html</context>
+          <context context-type="linenumber">34,35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8862884086881319825" datatype="html">
+        <source>Depuis <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ getOrigin(arr.lineId, selectedCity) }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/horaires/horaires.html</context>
+          <context context-type="linenumber">39,41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7257393309084846054" datatype="html">
+        <source>Départ :</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/itineraire/itineraire.html</context>
+          <context context-type="linenumber">4,5</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/itineraire/itineraire.html</context>
+          <context context-type="linenumber">26,27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="980105570407062299" datatype="html">
+        <source>Arrivée :</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/itineraire/itineraire.html</context>
+          <context context-type="linenumber">12,13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2569744627161069536" datatype="html">
+        <source>Classe :</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/itineraire/itineraire.html</context>
+          <context context-type="linenumber">19,20</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/itineraire/itineraire.html</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5038602985256833637" datatype="html">
+        <source>Choisissez votre départ, arrivée, classe et date pour afficher les itinéraires Hyperloop</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/itineraire/itineraire.html</context>
+          <context context-type="linenumber">34,35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="9101206942497285695" datatype="html">
+        <source>Sélectionnez vos informations ci-dessus puis cliquez sur &quot;Rechercher&quot; pour voir les trajets proposés.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/itineraire/itineraire.html</context>
+          <context context-type="linenumber">35,36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6945326567738080876" datatype="html">
+        <source>Trajets proposés</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/itineraire/itineraire.html</context>
+          <context context-type="linenumber">41,42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5225278029686799887" datatype="html">
+        <source>Détail de l&apos;itinéraire</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/itineraire/itineraire.html</context>
+          <context context-type="linenumber">58,59</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6101942219179288920" datatype="html">
+        <source>Ligne :</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/itineraire/itineraire.html</context>
+          <context context-type="linenumber">61</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1301039302963861523" datatype="html">
+        <source>Distance :</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/itineraire/itineraire.html</context>
+          <context context-type="linenumber">64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7136571918472892568" datatype="html">
+        <source>Durée estimée :</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/itineraire/itineraire.html</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2854877575652905847" datatype="html">
+        <source>Prix :</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/itineraire/itineraire.html</context>
+          <context context-type="linenumber">70</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="231727212546277213" datatype="html">
+        <source>Arrêts :</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/itineraire/itineraire.html</context>
+          <context context-type="linenumber">76,77</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -9,13 +9,28 @@
       "root": "",
       "sourceRoot": "src",
       "prefix": "app",
+      "i18n": {
+        "sourceLocale": "fr",
+        "locales": {
+        "en": {
+        "translation": "src/locale/messages.en.xlf",
+        "baseHref": ""
+        },
+        "ja": {
+        "translation": "src/locale/messages.ja.xlf",
+        "baseHref": ""
+        }
+        }
+        },
+
       "architect": {
         "build": {
           "builder": "@angular/build:application",
           "options": {
             "browser": "src/main.ts",
             "polyfills": [
-              "zone.js"
+              "zone.js",
+              "@angular/localize/init"
             ],
             "tsConfig": "tsconfig.app.json",
             "assets": [
@@ -44,6 +59,17 @@
               ],
               "outputHashing": "all"
             },
+            "en": {
+              "localize": ["en"],
+              "outputPath": "dist/site-en/",
+              "i18nMissingTranslation": "error"
+              },
+              "ja": {
+              "localize": ["ja"],
+              "outputPath": "dist/site-ja/",
+              "i18nMissingTranslation": "error"
+            },
+
             "development": {
               "optimization": false,
               "extractLicenses": false,
@@ -58,6 +84,13 @@
             "production": {
               "buildTarget": "hyperloop:build:production"
             },
+            "en": {
+              "buildTarget": "hyperloop:build:en"
+            },
+            "ja": {
+              "buildTarget": "hyperloop:build:ja"
+            },
+
             "development": {
               "buildTarget": "hyperloop:build:development"
             }
@@ -72,7 +105,8 @@
           "options": {
             "polyfills": [
               "zone.js",
-              "zone.js/testing"
+              "zone.js/testing",
+              "@angular/localize/init"
             ],
             "tsConfig": "tsconfig.spec.json",
             "assets": [

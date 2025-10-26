@@ -1,0 +1,85 @@
+<section class="itineraire-header dark">
+  <div class="itineraire-inputs">
+    <div class="input-group">
+      <label for="depart" i18n>Départ :</label>
+      <select id="depart" [(ngModel)]="depart" name="depart" required>
+        <option value="" disabled selected hidden i18n>Choisissez</option>
+        <option *ngFor="let stop of allStops" [value]="stop">{{ stop }}</option>
+      </select>
+    </div>
+    <span class="input-switch">&#8646;</span>
+    <div class="input-group">
+      <label for="arrivee" i18n>Arrivée :</label>
+      <select id="arrivee" [(ngModel)]="arrivee" name="arrivee" required>
+        <option value="" disabled selected hidden i18n>Choisissez</option>
+        <option *ngFor="let stop of allStops" [value]="stop">{{ stop }}</option>
+      </select>
+    </div>
+    <div class="input-group">
+      <label for="classeId" i18n>Classe :</label>
+      <select id="classeId" [(ngModel)]="classeId" name="classeId" required>
+        <option value="" disabled selected hidden i18n>Choisissez</option>
+        <option *ngFor="let c of classes" [value]="c.id">{{ c.name }}</option>
+      </select>
+    </div>
+    <div class="input-group">
+      <label for="date" i18n>Départ :</label>
+      <input id="date" type="date" [(ngModel)]="date" name="date">
+    </div>
+    <button type="button" class="btn" (click)="onFormSubmit()" i18n>Rechercher</button>
+  </div>
+</section>
+
+<div *ngIf="trajets.length === 0" class="itineraire-empty">
+  <h2 i18n>Choisissez votre départ, arrivée, classe et date pour afficher les itinéraires Hyperloop</h2>
+  <p i18n>Sélectionnez vos informations ci-dessus puis cliquez sur "Rechercher" pour voir les trajets proposés.</p>
+</div>
+
+<div class="itineraire-layout">
+  <!-- Liste des trajets -->
+  <aside class="itineraire-list">
+    <h2 i18n>Trajets proposés</h2>
+    <ul>
+      <li *ngFor="let trajet of trajets" [class.selected]="trajet === trajetSelectionne" (click)="selectTrajet(trajet)">
+        <div>
+          <span class="ligne">{{ trajet.ligne.name }}</span>
+          <span class="distance">{{ trajet.distance | number:'1.0-0' }} km</span>
+        </div>
+        <div>
+          <span class="duree">{{ trajet.duree | number:'1.1-1' }} h</span>
+          <span class="prix">{{ trajet.prix }} XPF</span>
+        </div>
+      </li>
+    </ul>
+  </aside>
+
+  <!-- Détail du trajet -->
+  <main class="itineraire-detail" *ngIf="trajetSelectionne">
+    <h2 i18n>Détail de l'itinéraire</h2>
+    <div class="detail-card">
+      <div>
+        <strong i18n>Ligne :</strong> {{ trajetSelectionne.ligne.name }}
+      </div>
+      <div>
+        <strong i18n>Distance :</strong> {{ trajetSelectionne.distance | number:'1.0-0' }} km
+      </div>
+      <div>
+        <strong i18n>Durée estimée :</strong> {{ trajetSelectionne.duree }} h
+      </div>
+      <div>
+        <strong i18n>Prix :</strong> {{ trajetSelectionne.prix }} XPF
+      </div>
+      <div>
+        <strong i18n>Classe :</strong> {{ trajetSelectionne.classe.name }}
+      </div>
+      <div>
+        <strong i18n>Arrêts :</strong>
+        <ul>
+          <li *ngFor="let stop of getArretsDirection(trajetSelectionne)">
+            {{ stop }}
+          </li>
+        </ul>
+      </div>
+    </div>
+  </main>
+</div>

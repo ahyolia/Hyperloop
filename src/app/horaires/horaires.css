@@ -1,0 +1,132 @@
+.horaires-intro {
+  text-align: center;
+  margin: 2rem 0 1rem 0;
+}
+
+.horaires-select {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.horaires-select select {
+  padding: 0.5rem 1rem;
+  font-size: 1.1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.horaires-result {
+  max-width: 500px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  padding: 2rem;
+}
+
+.horaires-result h2 {
+  margin-bottom: 1.2rem;
+}
+
+.horaires-result ul {
+  list-style: none;
+  padding: 0;
+}
+
+.horaires-result li {
+  font-size: 1.15rem;
+  margin-bottom: 0.7rem;
+}
+
+.horaires-header {
+  background: #181d23;
+  color: #fff;
+  padding: 1.5rem 2rem 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.horaires-ville-select {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.horaires-ville-select select {
+  background: #232833;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  padding: 0.5rem 1rem;
+}
+
+.horaires-tabs {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin: 2rem 0 1rem 0;
+}
+
+.horaires-tabs button {
+  background: #eaeaea;
+  border: none;
+  border-radius: 20px 20px 0 0;
+  padding: 0.7rem 2rem;
+  font-size: 1.1rem;
+  cursor: pointer;
+  color: #222;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.horaires-tabs button.active {
+  background: #C8B444;
+  color: #fff;
+}
+
+.horaires-list {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.horaire-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.2rem 2rem;
+  margin-bottom: 1rem;
+}
+
+.horaire-time {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #C8B444;
+  min-width: 80px;
+}
+
+.horaire-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.horaire-ligne, .horaire-dest, .horaire-orig {
+  font-size: 1.1rem;
+}
+
+.horaires-empty {
+  text-align: center;
+  margin: 4rem 0 2rem 0;
+  color: #444;
+}
+
+.horaires-empty h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  font-weight: normal;
+}

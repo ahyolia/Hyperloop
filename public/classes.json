@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1",
+    "name": "1ère classe",
+    "description": "Sièges larges et inclinables avec appuie-tête, vue panoramique sur le lagon et les paysages tropicaux de Nouvelle-Calédonie. Espace intime, finitions en bois, écrans individuels et service haut de gamme.",
+    "multiplier": 1.5,
+    "image": "assets/images/classes/classe_1.jpg"
+  },
+  {
+    "id": "2",
+    "name": "2ème classe",
+    "description": "Cabine moderne avec sièges confortables et tables pour travailler ou se détendre. Décor tropical subtil, grandes fenêtres offrant une vue sur les plages et les palmiers. Parfait équilibre entre confort et prix.",
+    "multiplier": 1.0,
+    "image": "assets/images/classes/classe_2.jpg"
+  },
+  {
+    "id": "3",
+    "name": "3ème classe",
+    "description": "Aménagement simple et fonctionnel avec sièges confortables disposés en rangées. Vue tropicale à travers de larges fenêtres, ambiance lumineuse et décontractée pour un voyage pratique et économique.",
+    "multiplier": 0.75,
+    "image": "assets/images/classes/classe_3.jpg"
+  }
+]

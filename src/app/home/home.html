@@ -1,0 +1,97 @@
+<div class="hero">
+  <div class="overlay">
+    <h1 i18n>Hyperloop Nouvelle-Calédonie</h1>
+    <p i18n>Voyagez entre lagons et montagnes en un temps record</p>
+
+    <!-- Barre de recherche itinéraire -->
+    <form class="search-bar-simple" (submit)="onSearch()">
+      <div class="search-group">
+        <label for="depart" i18n>Départ</label>
+        <select id="depart" [(ngModel)]="depart" name="depart" required>
+          <option value="" disabled selected hidden i18n>Choisissez</option>
+          <ng-container *ngFor="let stop of allStops">
+            <option [value]="stop">{{ stop }}</option>
+          </ng-container>
+        </select>
+      </div>
+      <div class="search-group">
+        <label for="arrivee" i18n>Arrivée</label>
+        <select id="arrivee" [(ngModel)]="arrivee" name="arrivee" required>
+          <option value="" disabled selected hidden i18n>Choisissez</option>
+          <ng-container *ngFor="let stop of allStops">
+            <option [value]="stop">{{ stop }}</option>
+          </ng-container>
+        </select>
+      </div>
+      <div class="search-group">
+        <label for="classeId" i18n>Classe</label>
+        <select id="classeId" [(ngModel)]="classeId" name="classeId" required>
+          <option value="" disabled selected hidden i18n>Choisissez</option>
+          <ng-container *ngFor="let c of classes">
+            <option [value]="c.id">{{ c.name }}</option>
+          </ng-container>
+        </select>
+      </div>
+      <div class="search-group">
+        <label for="date" i18n>Date</label>
+        <input id="date" type="date" [(ngModel)]="date" name="date" required>
+      </div>
+      <button type="submit" class="btn" i18n>Rechercher</button>
+    </form>
+  </div>
+</div>
+
+<section class="intro">
+  <div class="intro-content">
+    <h2 i18n>Bienvenue à bord</h2>
+    <p i18n>
+      L’Hyperloop est la nouvelle révolution du transport en Nouvelle-Calédonie.<br>
+      Plus rapide qu’un avion, plus confortable qu’un train, il vous emmène au cœur des paysages tropicaux en quelques minutes seulement.
+    </p>
+  </div>
+</section>
+<section class="actus">
+  <h2 i18n>Actualités</h2>
+  <div class="actus-list">
+    <div class="actus-card" *ngFor="let actus of actualites">
+      <img [src]="actus.image" alt="Image actu" />
+      <div class="actus-content">
+        <span class="actus-date">{{ actus.date }}</span>
+        <h3>{{ actus.titre }}</h3>
+        <p>{{ actus.texte }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="presentation">
+  <div class="presentation-row">
+    <div class="presentation-text">
+      <h2 i18n>Découvrez nos classes</h2>
+      <p i18n>
+        Confort ultime, vue panoramique ou voyage économique : choisissez la classe qui vous ressemble !<br>
+        Nos trois classes vous offrent chacune une expérience unique pour profiter pleinement de votre trajet en Nouvelle-Calédonie.
+      </p>
+      <a href="/classes" class="btn" i18n>Voir les classes</a>
+    </div>
+    <div class="presentation-image">
+      <img src="/classe_3.jpg" alt="Classe Hyperloop" />
+    </div>
+  </div>
+</section>
+
+<section class="presentation">
+  <div class="presentation-row reverse">
+    <div class="presentation-text">
+      <h2 i18n>Consultez les lignes et horaires selon votre ville</h2>
+      <p i18n>
+        Découvrez toutes les lignes Hyperloop disponibles au départ de votre ville.<br>
+        Consultez les horaires, explorez les itinéraires et trouvez l’option qui vous convient.
+      </p>
+      <a href="/horaires" class="btn" i18n>Voir les horaires et lignes</a>
+    </div>
+    <div class="presentation-image">
+      <img src="/lignes_horaires.jpg" alt="Lignes par ville" />
+    </div>
+  </div>
+</section>

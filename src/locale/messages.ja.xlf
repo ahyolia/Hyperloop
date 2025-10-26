@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="fr" datatype="plaintext" original="ng2.template">
+    <body>
+      <trans-unit id="3476583629594890489" datatype="html">
+        <source>Accueil</source>
+        <target>ホーム</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="1956073378030411818" datatype="html">
+        <source>Classes</source>
+        <target>クラス</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="2091993906376974" datatype="html">
+        <source>Itinéraires</source>
+        <target>ルート</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="4746424028063319439" datatype="html">
+        <source>Horaires</source>
+        <target>時刻表</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="9027242646857311536" datatype="html">
+        <source> Hyperloop Nouvelle-Calédonie<x id="LINE_BREAK" ctype="lb" equiv-text="&lt;br&gt;"/> Voyagez plus vite, plus loin, plus vert. </source>
+        <target>ハイパーループ・ニューカレドニア<x id="LINE_BREAK" ctype="lb" equiv-text="&lt;br&gt;"/> より速く、より遠く、よりエコに旅しよう。</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="7143579180750436311" datatype="html">
+        <source>Services</source>
+        <target>サービス</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="4700669626138247597" datatype="html">
+        <source>Réservation</source>
+        <target>予約</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="5368509362627036368" datatype="html">
+        <source>Entreprise</source>
+        <target>企業情報</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="7131503233535545455" datatype="html">
+        <source>À propos</source>
+        <target>概要</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="3124071021732636543" datatype="html">
+        <source>Équipe</source>
+        <target>チーム</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="3367314208365164186" datatype="html">
+        <source>Actualités</source>
+        <target>ニュース</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="3347392384326074278" datatype="html">
+        <source>Liens utiles</source>
+        <target>便利なリンク</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="7922989125096435449" datatype="html">
+        <source>Contact</source>
+        <target>お問い合わせ</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="2806917038528218276" datatype="html">
+        <source>FAQ</source>
+        <target>よくある質問</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="2288513108450439427" datatype="html">
+        <source>Support</source>
+        <target>サポート</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="4591804864028254190" datatype="html">
+        <source>Légal</source>
+        <target>法的情報</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="5066959347903984445" datatype="html">
+        <source>Accessibilité</source>
+        <target>アクセシビリティ</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="2079395509894825886" datatype="html">
+        <source>Conditions</source>
+        <target>利用規約</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="3429759362398082078" datatype="html">
+        <source>Politique de remboursement</source>
+        <target>返金ポリシー</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="1282533664798389802" datatype="html">
+        <source> © 2025 Hyperloop Nouvelle-Calédonie. Tous droits réservés. </source>
+        <target> © 2025 ハイパーループ・ニューカレドニア。全著作権所有。</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="2172907917866588052" datatype="html">
+        <source>Nos classes Hyperloop</source>
+        <target>ハイパーループのクラス一覧</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="655390650761334338" datatype="html">
+        <source> Choisissez la classe qui correspond à votre style de voyage : confort premium, équilibre ou économie.<x id="LINE_BREAK" ctype="lb" equiv-text="&lt;br&gt;"/> Découvrez les détails, les équipements et les tarifs pour chaque classe. </source>
+        <target>旅行スタイルに合わせて、プレミアム快適・バランス・エコノミーからクラスを選択してください。<x id="LINE_BREAK" ctype="lb" equiv-text="&lt;br&gt;"/> 各クラスの詳細、設備、料金をご覧いただけます。</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="5003654656628947608" datatype="html">
+        <source> Sièges larges et inclinables avec appuie-tête, vue panoramique sur le lagon et les paysages tropicaux.<x id="LINE_BREAK" ctype="lb" equiv-text="&lt;br&gt;"/> Espace intime, finitions en bois, écrans individuels et service haut de gamme. </source>
+        <target>広くリクライニング可能なヘッドレスト付きシート、ラグーンと南国の景色のパノラマビュー。<x id="LINE_BREAK" ctype="lb" equiv-text="&lt;br&gt;"/> プライベート空間、木製仕上げ、個別スクリーン、高級サービス。</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="1091834982445542733" datatype="html">
+        <source>Tarif :</source>
+        <target>料金：</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="2121999033739172830" datatype="html">
+        <source>+50% du prix de base </source>
+        <target>基本料金の+50%</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="8365337135750672465" datatype="html">
+        <source>(base = 3ème classe)</source>
+        <target>（基本＝3等）</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="1004201144736176743" datatype="html">
+        <source>2ème classe</source>
+        <target>2等</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="5449435823473332563" datatype="html">
+        <source> Cabine moderne avec sièges confortables et tables pour travailler ou se détendre.<x id="LINE_BREAK" ctype="lb" equiv-text="&lt;br&gt;"/> Grandes fenêtres, décor tropical subtil, parfait équilibre entre confort et prix. </source>
+        <target>快適な座席と仕事やリラックスのためのテーブルがあるモダンなキャビン。<x id="LINE_BREAK" ctype="lb" equiv-text="&lt;br&gt;"/> 大きな窓、さりげない南国風インテリア、快適さと価格の完璧なバランス。</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="1329277789863616021" datatype="html">
+        <source>+15% du prix de base </source>
+        <target>基本料金の+15%</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="2110031971462830681" datatype="html">
+        <source>3ème classe</source>
+        <target>3等</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="5319094596618683937" datatype="html">
+        <source> Aménagement simple et fonctionnel avec sièges confortables en rangées.<x id="LINE_BREAK" ctype="lb" equiv-text="&lt;br&gt;"/> Vue tropicale à travers de larges fenêtres, ambiance lumineuse et décontractée pour un voyage économique. </source>
+        <target>シンプルで機能的なレイアウト、快適な列席。<x id="LINE_BREAK" ctype="lb" equiv-text="&lt;br&gt;"/> 大きな窓からの南国の景色、明るくリラックスした雰囲気で経済的な旅。</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="8112328413408594609" datatype="html">
+        <source>Prix de base</source>
+        <target>基本料金</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="9081602487703614981" datatype="html">
+        <source>Hyperloop Nouvelle-Calédonie</source>
+        <target>ハイパーループ・ニューカレドニア</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="4020184831712101063" datatype="html">
+        <source>Voyagez entre lagons et montagnes en un temps record</source>
+        <target>ラグーンと山々を最速で旅しよう</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="3243838789504652996" datatype="html">
+        <source>Départ</source>
+        <target>出発</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="3116319235279781447" datatype="html">
+        <source>Choisissez</source>
+        <target>選択</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="7163148973019066404" datatype="html">
+        <source>Arrivée</source>
+        <target>到着</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="4068343451494843053" datatype="html">
+        <source>Classe</source>
+        <target>クラス</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="3973931101896534797" datatype="html">
+        <source>Date</source>
+        <target>日付</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="5829380065548494521" datatype="html">
+        <source>Rechercher</source>
+        <target>検索</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="7918225152361373981" datatype="html">
+        <source>Bienvenue à bord</source>
+        <target>ご乗車ありがとうございます</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="2026334288521014368" datatype="html">
+        <source> L’Hyperloop est la nouvelle révolution du transport en Nouvelle-Calédonie.<x id="LINE_BREAK" ctype="lb" equiv-text="&lt;br&gt;"/> Plus rapide qu’un avion, plus confortable qu’un train, il vous emmène au cœur des paysages tropicaux en quelques minutes seulement. </source>
+        <target>ハイパーループはニューカレドニアの新しい交通革命です。<x id="LINE_BREAK" ctype="lb" equiv-text="&lt;br&gt;"/> 飛行機より速く、列車より快適、南国の景色の中心へ数分でご案内します。</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="7776681034232664392" datatype="html">
+        <source>Découvrez nos classes</source>
+        <target>クラスを紹介</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="3587540576860147049" datatype="html">
+        <source> Confort ultime, vue panoramique ou voyage économique : choisissez la classe qui vous ressemble !<x id="LINE_BREAK" ctype="lb" equiv-text="&lt;br&gt;"/> Nos trois classes vous offrent chacune une expérience unique pour profiter pleinement de votre trajet en Nouvelle-Calédonie. </source>
+        <target>究極の快適さ、パノラマビュー、経済的な旅：あなたに合ったクラスを選択！<x id="LINE_BREAK" ctype="lb" equiv-text="&lt;br&gt;"/> 3つのクラスがそれぞれニューカレドニアの旅を最大限に楽しむユニークな体験を提供します。</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="7987592454093978426" datatype="html">
+        <source>Voir les classes</source>
+        <target>クラスを見る</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="1643917622091164583" datatype="html">
+        <source>Consultez les lignes et horaires selon votre ville</source>
+        <target>都市ごとの路線と時刻表を確認</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="9012554220183795222" datatype="html">
+        <source> Découvrez toutes les lignes Hyperloop disponibles au départ de votre ville.<x id="LINE_BREAK" ctype="lb" equiv-text="&lt;br&gt;"/> Consultez les horaires, explorez les itinéraires et trouvez l’option qui vous convient. </source>
+        <target>あなたの都市から利用できるハイパーループの路線をすべてご紹介。<x id="LINE_BREAK" ctype="lb" equiv-text="&lt;br&gt;"/> 時刻表を確認し、ルートを探し、最適なオプションを見つけましょう。</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="4053465280213902023" datatype="html">
+        <source>Voir les horaires et lignes</source>
+        <target>時刻表と路線を見る</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="837148028879406221" datatype="html">
+        <source>Horaires Hyperloop</source>
+        <target>ハイパーループ時刻表</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="408556994870438125" datatype="html">
+        <source>Ville :</source>
+        <target>都市：</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="2723254492889602105" datatype="html">
+        <source>Choisissez une ville</source>
+        <target>都市を選択</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="7164367105993970694" datatype="html">
+        <source>Choisissez une ville pour afficher les horaires Hyperloop</source>
+        <target>都市を選択してハイパーループの時刻表を表示</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="7536197112387415115" datatype="html">
+        <source>Sélectionnez votre ville de départ ou d’arrivée dans la liste ci-dessus pour consulter les lignes et horaires disponibles.</source>
+        <target>出発または到着都市を上のリストから選択して、利用可能な路線と時刻表を確認してください。</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="6077158609901099176" datatype="html">
+        <source>Départs</source>
+        <target>出発</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="3428274389551627077" datatype="html">
+        <source>Arrivées</source>
+        <target>到着</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="1219696759389396685" datatype="html">
+        <source>Départs depuis <x id="INTERPOLATION" equiv-text="{{ selectedCity }}"/></source>
+        <target><x id="INTERPOLATION" equiv-text="{{ selectedCity }}"/>からの出発</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="9041881571771213225" datatype="html">
+        <source>Ligne <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ dep.lineId }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></source>
+        <target>路線 <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ dep.lineId }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="3297745773829806993" datatype="html">
+        <source>Vers <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ getDestination(dep.lineId, selectedCity) }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></source>
+        <target><x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ getDestination(dep.lineId, selectedCity) }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/>行き</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="6780775708939759336" datatype="html">
+        <source>Arrivées à <x id="INTERPOLATION" equiv-text="{{ selectedCity }}"/></source>
+        <target><x id="INTERPOLATION" equiv-text="{{ selectedCity }}"/>への到着</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="8862884086881319825" datatype="html">
+        <source>Depuis <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ getOrigin(arr.lineId, selectedCity) }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></source>
+        <target><x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ getOrigin(arr.lineId, selectedCity) }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/>から</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="7257393309084846054" datatype="html">
+        <source>Départ :</source>
+        <target>出発：</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="980105570407062299" datatype="html">
+        <source>Arrivée :</source>
+        <target>到着：</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="2569744627161069536" datatype="html">
+        <source>Classe :</source>
+        <target>クラス：</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="5038602985256833637" datatype="html">
+        <source>Choisissez votre départ, arrivée, classe et date pour afficher les itinéraires Hyperloop</source>
+        <target>出発、到着、クラス、日付を選択してハイパーループのルートを表示</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="9101206942497285695" datatype="html">
+        <source>Sélectionnez vos informations ci-dessus puis cliquez sur &quot;Rechercher&quot; pour voir les trajets proposés.</source>
+        <target>上記の情報を選択し、「検索」をクリックして提案されたルートを表示してください。</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="6945326567738080876" datatype="html">
+        <source>Trajets proposés</source>
+        <target>提案されたルート</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="5225278029686799887" datatype="html">
+        <source>Détail de l&apos;itinéraire</source>
+        <target>ルート詳細</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="6101942219179288920" datatype="html">
+        <source>Ligne :</source>
+        <target>路線：</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="1301039302963861523" datatype="html">
+        <source>Distance :</source>
+        <target>距離：</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="7136571918472892568" datatype="html">
+        <source>Durée estimée :</source>
+        <target>所要時間：</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="2854877575652905847" datatype="html">
+        <source>Prix :</source>
+        <target>料金：</target>
+        <!-- ...context... -->
+      </trans-unit>
+      <trans-unit id="231727212546277213" datatype="html">
+        <source>Arrêts :</source>
+        <target>停車駅：</target>
+        <!-- ...context... -->
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

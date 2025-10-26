@@ -1,0 +1,144 @@
+[
+  {
+    "city": "Nouméa",
+    "departures": [
+      { "lineId": "L1", "time": "08:00", "destination": "Bourail" },
+      { "lineId": "L1", "time": "14:00", "destination": "Bourail" },
+      { "lineId": "L3", "time": "09:00", "destination": "Lifou" },
+      { "lineId": "L4", "time": "10:00", "destination": "Maré" },
+      { "lineId": "L5", "time": "11:00", "destination": "Ouvéa" }
+    ],
+    "arrivals": [
+      { "lineId": "L1", "time": "13:00", "origin": "Bourail" },
+      { "lineId": "L1", "time": "19:00", "origin": "Bourail" },
+      { "lineId": "L3", "time": "15:00", "origin": "Lifou" },
+      { "lineId": "L4", "time": "16:00", "origin": "Maré" },
+      { "lineId": "L5", "time": "17:00", "origin": "Ouvéa" }
+    ]
+  },
+  {
+    "city": "Bourail",
+    "departures": [
+      { "lineId": "L1", "time": "09:30", "destination": "Nouméa" },
+      { "lineId": "L2", "time": "11:00", "destination": "Voh" }
+    ],
+    "arrivals": [
+      { "lineId": "L1", "time": "10:30", "origin": "Nouméa" },
+      { "lineId": "L2", "time": "15:00", "origin": "Voh" }
+    ]
+  },
+  {
+    "city": "Koné",
+    "departures": [
+      { "lineId": "L2", "time": "13:00", "destination": "Voh" },
+      { "lineId": "L6", "time": "08:30", "destination": "Lifou" },
+      { "lineId": "L7", "time": "09:30", "destination": "Maré" },
+      { "lineId": "L8", "time": "10:30", "destination": "Ouvéa" }
+    ],
+    "arrivals": [
+      { "lineId": "L2", "time": "17:00", "origin": "Voh" },
+      { "lineId": "L6", "time": "15:00", "origin": "Lifou" },
+      { "lineId": "L7", "time": "16:00", "origin": "Maré" },
+      { "lineId": "L8", "time": "17:00", "origin": "Ouvéa" }
+    ]
+  },
+  {
+    "city": "Voh",
+    "departures": [
+      { "lineId": "L2", "time": "12:00", "destination": "Bourail" },
+      { "lineId": "L6", "time": "11:00", "destination": "Lifou" },
+      { "lineId": "L7", "time": "12:00", "destination": "Maré" },
+      { "lineId": "L8", "time": "13:00", "destination": "Ouvéa" }
+    ],
+    "arrivals": [
+      { "lineId": "L2", "time": "16:00", "origin": "Bourail" },
+      { "lineId": "L6", "time": "16:00", "origin": "Lifou" },
+      { "lineId": "L7", "time": "17:00", "origin": "Maré" },
+      { "lineId": "L8", "time": "18:00", "origin": "Ouvéa" }
+    ]
+  },
+  {
+    "city": "Lifou",
+    "departures": [
+      { "lineId": "L3", "time": "13:00", "destination": "Nouméa" },
+      { "lineId": "L6", "time": "14:00", "destination": "Koné" }
+    ],
+    "arrivals": [
+      { "lineId": "L3", "time": "09:00", "origin": "Nouméa" },
+      { "lineId": "L6", "time": "08:30", "origin": "Koné" }
+    ]
+  },
+  {
+    "city": "Maré",
+    "departures": [
+      { "lineId": "L4", "time": "14:30", "destination": "Nouméa" },
+      { "lineId": "L7", "time": "15:30", "destination": "Koné" }
+    ],
+    "arrivals": [
+      { "lineId": "L4", "time": "10:00", "origin": "Nouméa" },
+      { "lineId": "L7", "time": "09:30", "origin": "Koné" }
+    ]
+  },
+  {
+    "city": "Ouvéa",
+    "departures": [
+      { "lineId": "L5", "time": "15:00", "destination": "Nouméa" },
+      { "lineId": "L8", "time": "16:00", "destination": "Koné" }
+    ],
+    "arrivals": [
+      { "lineId": "L5", "time": "11:00", "origin": "Nouméa" },
+      { "lineId": "L8", "time": "10:30", "origin": "Koné" }
+    ]
+  },
+  {
+    "city": "Pouembout",
+    "departures": [
+      { "lineId": "L2", "time": "14:00", "destination": "Voh" },
+      { "lineId": "L6", "time": "09:00", "destination": "Lifou" },
+      { "lineId": "L7", "time": "10:00", "destination": "Maré" },
+      { "lineId": "L8", "time": "11:00", "destination": "Ouvéa" }
+    ],
+    "arrivals": [
+      { "lineId": "L2", "time": "18:00", "origin": "Voh" },
+      { "lineId": "L6", "time": "15:30", "origin": "Lifou" },
+      { "lineId": "L7", "time": "16:30", "origin": "Maré" },
+      { "lineId": "L8", "time": "17:30", "origin": "Ouvéa" }
+    ]
+  },
+  {
+    "city": "Poya",
+    "departures": [
+      { "lineId": "L2", "time": "15:00", "destination": "Koné" }
+    ],
+    "arrivals": [
+      { "lineId": "L2", "time": "19:00", "origin": "Koné" }
+    ]
+  },
+  {
+    "city": "Boulouparis",
+    "departures": [
+      { "lineId": "L1", "time": "10:00", "destination": "Nouméa" }
+    ],
+    "arrivals": [
+      { "lineId": "L1", "time": "11:00", "origin": "Nouméa" }
+    ]
+  },
+  {
+    "city": "La Foa",
+    "departures": [
+      { "lineId": "L1", "time": "11:00", "destination": "Nouméa" }
+    ],
+    "arrivals": [
+      { "lineId": "L1", "time": "12:00", "origin": "Nouméa" }
+    ]
+  },
+  {
+    "city": "Mont-Dore",
+    "departures": [
+      { "lineId": "L1", "time": "12:00", "destination": "Nouméa" }
+    ],
+    "arrivals": [
+      { "lineId": "L1", "time": "13:00", "origin": "Nouméa" }
+    ]
+  }
+]

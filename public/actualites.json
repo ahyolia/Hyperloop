@@ -1,0 +1,20 @@
+[
+  {
+    "image": "/actu_2.jpg",
+    "date": "10 août 2025",
+    "titre": "Ouverture de la nouvelle ligne Sud",
+    "texte": "Découvrez la nouvelle ligne Hyperloop entre Nouméa et Bourail, plus rapide et plus confortable."
+  },
+  {
+    "image": "/anniversary.jpg",
+    "date": "05 août 2025",
+    "titre": "Hyperloop fête ses 2 ans",
+    "texte": "Déjà 2 ans de trajets innovants en Nouvelle-Calédonie ! Merci à tous nos voyageurs."
+  },
+  {
+    "image": "/actu_1.jpg",
+    "date": "28 juillet 2025",
+    "titre": "Nouveaux horaires pour l’été",
+    "texte": "Les horaires Hyperloop évoluent pour mieux répondre à vos besoins pendant la saison estivale."
+  }
+]

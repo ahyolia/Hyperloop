@@ -1,0 +1,42 @@
+<section class="horaires-header">
+  <h1 i18n>Horaires Hyperloop</h1>
+  <div class="horaires-ville-select">
+    <label for="city" i18n>Ville :</label>
+    <select id="city" [(ngModel)]="selectedCity">
+      <option value="" disabled selected i18n>Choisissez une ville</option>
+      <option *ngFor="let h of horaires" [value]="h.city">{{ h.city }}</option>
+    </select>
+  </div>
+</section>
+
+<div *ngIf="!selectedCity" class="horaires-empty">
+  <h2 i18n>Choisissez une ville pour afficher les horaires Hyperloop</h2>
+  <p i18n>Sélectionnez votre ville de départ ou d’arrivée dans la liste ci-dessus pour consulter les lignes et horaires disponibles.</p>
+</div>
+
+<div *ngIf="selectedCity" class="horaires-tabs">
+  <button [class.active]="tab === 'depart'" (click)="tab = 'depart'" i18n>Départs</button>
+  <button [class.active]="tab === 'arrivee'" (click)="tab = 'arrivee'" i18n>Arrivées</button>
+</div>
+
+<div *ngIf="selectedCity && tab === 'depart'" class="horaires-list">
+  <h2 i18n>Départs depuis {{ selectedCity }}</h2>
+  <div *ngFor="let dep of getDepartures(selectedCity)" class="horaire-card">
+    <div class="horaire-time">{{ dep.time }}</div>
+    <div class="horaire-info">
+      <div class="horaire-ligne" i18n>Ligne <strong>{{ dep.lineId }}</strong></div>
+      <div class="horaire-dest" i18n>Vers <strong>{{ getDestination(dep.lineId, selectedCity) }}</strong></div>
+    </div>
+  </div>
+</div>
+
+<div *ngIf="selectedCity && tab === 'arrivee'" class="horaires-list">
+  <h2 i18n>Arrivées à {{ selectedCity }}</h2>
+  <div *ngFor="let arr of getArrivals(selectedCity)" class="horaire-card">
+    <div class="horaire-time">{{ arr.time }}</div>
+    <div class="horaire-info">
+      <div class="horaire-ligne" i18n>Ligne <strong>{{ arr.lineId }}</strong></div>
+      <div class="horaire-orig" i18n>Depuis <strong>{{ getOrigin(arr.lineId, selectedCity) }}</strong></div>
+    </div>
+  </div>
+</div>
