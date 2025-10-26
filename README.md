@@ -1,59 +1,68 @@
 # Hyperloop
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.1.1.
+Hyperloop is an Angular web application (generated with Angular CLI v20.1.1) that provides an interface to view public transit data (schedules, lines, classes, news) and navigate between different views of the app.
 
-## Development server
+Important: the `node_modules/` folder is not included in this repository. Before running the app, install dependencies:
 
-To start a local development server, run:
+```sh
+npm install
+```
+
+## Project overview
+
+Hyperloop displays public data (JSON files in the public folder) through an Angular frontend. It follows a typical Angular architecture with components, services, and the Angular Router to separate UI, state and business logic.
+
+Key features
+- Read and display public data: schedules, lines, classes, news.
+- Client-side routing with Angular Router for multiple views/pages.
+- Component-based UI and services for data fetching and business logic.
+- Unit tests configured with Karma + Jasmine (via Angular CLI).
+- Build optimization for production with `ng build`.
+
+## Development
+
+Start local dev server:
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Open http://localhost:4200/ — the app reloads automatically on source changes.
 
-## Code scaffolding
+Useful commands
+- Install dependencies:
+  ```bash
+  npm install
+  ```
+- Serve in development:
+  ```bash
+  ng serve
+  ```
+- Build for production:
+  ```bash
+  ng build
+  ```
+- Run unit tests:
+  ```bash
+  ng test
+  ```
+- Run end-to-end tests (if configured):
+  ```bash
+  ng e2e
+  ```
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Project structure (high level)
+- public/ — public assets and JSON data (e.g. actualites.json, horaires.json)
+- src/ — Angular source code
+  - src/main.ts — application entry point
+  - src/app/ — components, services, and routing
+- angular.json — Angular CLI configuration
+- package.json — scripts and dependencies
 
-```bash
-ng generate component component-name
-```
+## Contributing
+- Install dependencies (`npm install`).
+- Follow TypeScript and Angular style conventions used in the project.
+- Run tests before submitting a PR: `npm test`.
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## References
+- Angular CLI documentation: https://angular.dev/tools/cli
